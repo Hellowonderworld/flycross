@@ -1,0 +1,13 @@
+2026-11-24 15:41:44.821 CST [12264] LOG:  starting PostgreSQL 17.6 on x86_64-windows, compiled by msvc-19.44.35214, 64-bit
+2026-11-24 15:41:44.824 CST [12264] LOG:  listening on IPv6 address "::1", port 5432
+2026-11-24 15:41:44.824 CST [12264] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-11-24 15:41:44.849 CST [11320] LOG:  database system was shut down at 2026-11-24 15:40:59 CST
+2026-11-24 15:41:44.860 CST [12264] LOG:  database system is ready to accept connections
+2026-11-24 15:46:30.639 CST [16200] ERROR:  canceling statement due to user request
+2026-11-24 15:46:30.639 CST [12264] LOG:  received fast shutdown request
+2026-11-24 15:46:30.641 CST [12264] LOG:  aborting any active transactions
+2026-11-24 15:46:30.642 CST [12264] LOG:  background worker "logical replication launcher" (PID 16200) exited with exit code 1
+2026-11-24 15:46:30.644 CST [10200] LOG:  shutting down
+2026-11-24 15:46:30.645 CST [10200] LOG:  checkpoint starting: shutdown immediate
+2026-11-24 15:46:30.905 CST [10200] LOG:  checkpoint complete: wrote 1010 buffers (6.2%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.051 s, sync=0.204 s, total=0.261 s; sync files=310, longest=0.004 s, average=0.001 s; distance=4827 kB, estimate=4827 kB; lsn=0/1A27908, redo lsn=0/1A27908
+2026-11-24 15:46:31.263 CST [12264] LOG:  database system is shut down
