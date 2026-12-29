@@ -1,0 +1,9 @@
+• FBgn：基因（gene）
+• FBal：對偶基因（allele）
+• FBba：平衡染色體／基因型變異（balancer/genotype variant）
+• FBst：品系／庫存（stock）
+• FBti：轉座子插入（transposable element insertion）
+• FBtp：轉殖構築體或天然轉座子（transgenic construct / natural transposon）
+• FBtr / FBpp：轉錄本（transcript）/ 多肽（polypeptide）
+• FBrf：文獻參考（reference）
+• FBto / FBmc / FBlc：實驗工具（experimental tools）、分子構築體（molecular construct）、大型資料集詮釋資料（large dataset metadata）
